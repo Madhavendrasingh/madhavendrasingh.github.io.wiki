@@ -7,10 +7,8 @@ Final outcome for this will be that it will be embedded to a utility dashboard.
 Example -
 Water utility system for a city, so the dashboard used for monitoring it will 
 have a section where a map will show the pipelines, sensors and other components 
-of the system. The dashboard need a map so this may be a possible solution,
-![](https://drive.google.com/file/d/1yzxNThqD1XWNtnw9yvVBdOTtIhyInmps/view?usp=sharing)
-
-
+of the system. The dashboard need a map so this may be a possible solution for
+incorporating a map which can have some working features as well.
 
 
 If you have any suggestions do drop them https://github.com/Madhavendrasingh/Madhavendrasingh.github.io/issues  
